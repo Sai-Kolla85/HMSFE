@@ -15,7 +15,7 @@ const Login = () => {
       : { email, password };
 
     try {
-      const response = await fetch(`http://localhost:30083/hms/${endpoint}`, {
+      const response = await fetch(`http://localhost:30083/${endpoint}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
